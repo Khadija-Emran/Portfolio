@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Khadija Emran — Portfolio</title>
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet" />
+
+  <!-- FontAwesome -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    integrity="sha512-papbNt5jA+7qEwlGiik36Z+zQ4Ki3D3I1v9TnM84VoZKaT9MTm7j+gZWQU0yNZmA0IpV5UQKnVZ9C1DcqTA+qw=="
+    crossorigin="anonymous"
+    referrerpolicy="no-referrer"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header role="banner">
+    <nav id="navbar" aria-label="Primary Navigation">
+      <div class="nav-wrapper container">
+        <a href="#hero" class="logo" aria-label="Homepage">Khadija Emran</a>
+        <ul class="nav-links" role="menubar">
+          <li role="none"><a href="#hero" role="menuitem" tabindex="0" data-i18n="nav.home">Home</a></li>
+          <li role="none"><a href="#about" role="menuitem" tabindex="0" data-i18n="nav.about">About Me</a></li>
+          <li role="none"><a href="#skills" role="menuitem" tabindex="0" data-i18n="nav.skills">Skills</a></li>
+          <li role="none"><a href="#projects" role="menuitem" tabindex="0" data-i18n="nav.projects">Projects</a></li>
+          <li role="none"><a href="#contact" role="menuitem" tabindex="0" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+        <div class="toggles">
+          <button id="mode-toggle" aria-label="Toggle Dark/Bright Mode" aria-pressed="false" style="background:none; border:none; cursor:pointer;">
+  <!-- Moon icon -->
+  <svg id="icon-moon" class="icon-moon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" stroke="currentColor"
+       stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" style="display:inline-block;">
+    <path d="M21 12.79A9 9 0 0112.21 3 7 7 0 0012 21a9 9 0 009-8.21z"></path>
+  </svg>
+
+  <!-- Sun icon -->
+  <svg id="icon-sun" class="icon-sun" http://www.w3.org/2000/svg" width="24" height="24" fill="none" stroke="currentColor"
+       stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" style="display:none;">
+    <circle cx="12" cy="12" r="5"></circle>
+    <line x1="12" y1="1" x2="12" y2="3"></line>
+    <line x1="12" y1="21" x2="12" y2="23"></line>
+    <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+    <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+    <line x1="1" y1="12" x2="3" y2="12"></line>
+    <line x1="21" y1="12" x2="23" y2="12"></line>
+    <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+    <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+  </svg>
+</button>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section id="hero" class="section hero" tabindex="-1">
+      <div class="container hero-content">
+          <h1 data-i18n="hero.name">Khadija Emran</h1>
+        
+        <!-- Robot animation <div id="lottie-animation"></div>-->
+          <p class="headline" data-i18n="hero.headline">
+          Full-Stack Developer | Problem Solver | Passionate about Tech & Education
+          </p>
+           <a href="assets/Khadija_Emran_ATS_CV.pdf" class="btn btn-primary" aria-label="Download CV" data-i18n="hero.downloadCV">Download CV</a>
+              
+        </div>
+    </section>
+
+    <section id="about" class="section about" tabindex="-1">
+      <div class="container">
+        <h2 data-i18n="about.title">About Me</h2>
+        <p data-i18n="about.summary">
+          I am a passionate software engineer specialized in frontend and mobile development, with professional experience in Angular, Flutter, and WordPress integration. I enjoy solving problems and designing user-friendly interfaces.
+        </p>
+        <p class="open-to-work" data-i18n="about.openToWork">Open to Remote Work</p><br>
+        <p class="contact-info" data-i18n="hero.location">
+          Amran, Yemen &nbsp;&middot;&nbsp; emrankhadija5@gmail.com &nbsp;&middot;&nbsp; +967717051537
+        </p>
+      </div>
+    </section>
+
+    <section id="skills" class="section skills" tabindex="-1">
+      <div class="container">
+        <h2 data-i18n="skills.title">Technical Skills</h2>
+        <div class="skills-grid" role="list">
+          <article class="skill-box" role="listitem" tabindex="0" aria-label="Frontend Skills">
+            <h3>Frontend</h3>
+            <p>HTML5, CSS3, Bootstrap, JavaScript, React, Angular</p>
+          </article>
+          <article class="skill-box" role="listitem" tabindex="0" aria-label="Backend Skills">
+            <h3>Backend</h3>
+            <p>PHP, WordPress, WooCommerce</p>
+          </article>
+          <article class="skill-box" role="listitem" tabindex="0" aria-label="Mobile Development Skills">
+            <h3>Mobile Development</h3>
+            <p>Flutter (FluxStore), Dart</p>
+          </article>
+          <article class="skill-box" role="listitem" tabindex="0" aria-label="Database Skills">
+            <h3>Database</h3>
+            <p>SQL</p>
+          </article>
+          <article class="skill-box" role="listitem" tabindex="0" aria-label="Tools Skills">
+            <h3>Tools</h3>
+            <p>Git, GitHub, Figma</p>
+          </article>
+          <article class="skill-box" role="listitem" tabindex="0" aria-label="Other Skills">
+            <h3>Other</h3>
+            <p>Problem Solving, UX/UI Design, Localization, Remote Collaboration</p>
+          </article>
+        </div>
+         
+
+      </div>
+    </section>
+   <section id="projects" class="section projects">
+  <div class="container">
+    <h2 class="section-title">My Projects</h2>
+
+    <div class="projects-grid">
+
+      <!-- Project 1 -->
+      <div class="project-card">
+        <h3 class="project-title">SouqPromax E-commerce App</h3>
+        <p class="project-description">
+          Customized a Flutter-based e-commerce app using the FluxStore template, integrated with WooCommerce backend, enhanced UI/UX, applied branding, and added multilingual localization.
+        </p>
+        <ul class="project-tech">
+          <li>Flutter</li>
+          <li>WooCommerce</li>
+          <li>WordPress</li>
+        </ul>
+        <div class="project-links center-btn">
+          <a href="https://github.com/Khadija-Emran/souqpromax" class="btn btn-github" target="_blank" rel="noopener noreferrer">
+            <!-- GitHub SVG Icon -->
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true" focusable="false" style="margin-right:8px;">
+              <path d="M12 0C5.372 0 0 5.373 0 12c0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.726-4.042-1.61-4.042-1.61-.546-1.388-1.333-1.758-1.333-1.758-1.089-.745.083-.73.083-.73 1.205.084 1.84 1.236 1.84 1.236 1.07 1.834 2.807 1.304 3.492.997.108-.776.418-1.305.76-1.605-2.665-.304-5.467-1.334-5.467-5.933 0-1.311.468-2.38 1.235-3.22-.123-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.3 1.23a11.5 11.5 0 013.003-.404c1.018.005 2.045.138 3.003.404 2.29-1.552 3.296-1.23 3.296-1.23.654 1.653.242 2.874.12 3.176.77.84 1.234 1.909 1.234 3.22 0 4.61-2.807 5.625-5.48 5.922.43.37.81 1.103.81 2.222 0 1.606-.015 2.9-.015 3.293 0 .322.217.694.825.576C20.565 21.796 24 17.3 24 12c0-6.627-5.373-12-12-12z"/>
+            </svg>
+            View on GitHub
+          </a>
+        </div>
+      </div>
+
+      <!-- Project 2 -->
+      <div class="project-card">
+        <h3 class="project-title">SouqPromax Manager App</h3>
+        <p class="project-description">
+          Developed seller management app using FluxStore Manager, enabling vendors to manage orders, products, and settings, fully synced with SouqPromax backend.
+        </p>
+        <ul class="project-tech">
+          <li>Flutter</li>
+          <li>WooCommerce</li>
+        </ul>
+        <div class="project-links center-btn">
+          <a href="https://github.com/Khadija-Emran/souqpromaxmanager" class="btn btn-github" target="_blank" rel="noopener noreferrer">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true" focusable="false" style="margin-right:8px;">
+              <path d="M12 0C5.372 0 0 5.373 0 12c0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.726-4.042-1.61-4.042-1.61-.546-1.388-1.333-1.758-1.333-1.758-1.089-.745.083-.73.083-.73 1.205.084 1.84 1.236 1.84 1.236 1.07 1.834 2.807 1.304 3.492.997.108-.776.418-1.305.76-1.605-2.665-.304-5.467-1.334-5.467-5.933 0-1.311.468-2.38 1.235-3.22-.123-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.3 1.23a11.5 11.5 0 013.003-.404c1.018.005 2.045.138 3.003.404 2.29-1.552 3.296-1.23 3.296-1.23.654 1.653.242 2.874.12 3.176.77.84 1.234 1.909 1.234 3.22 0 4.61-2.807 5.625-5.48 5.922.43.37.81 1.103.81 2.222 0 1.606-.015 2.9-.015 3.293 0 .322.217.694.825.576C20.565 21.796 24 17.3 24 12c0-6.627-5.373-12-12-12z"/>
+            </svg>
+            View on GitHub
+          </a>
+        </div>
+      </div>
+
+      <!-- Project 3 -->
+      <div class="project-card">
+        <h3 class="project-title">AlienFriend Browser Game</h3>
+        <p class="project-description">
+          Built a browser-based interactive game using HTML5, CSS3, JavaScript, and React, focusing on animations, interactivity, and responsiveness.
+        </p>
+        <ul class="project-tech">
+          <li>React</li>
+          <li>JavaScript</li>
+          <li>CSS3</li>
+        </ul>
+        <div class="project-links center-btn">
+          <a href="https://github.com/Khadija-Emran/AlienFriend.git" class="btn btn-github" target="_blank" rel="noopener noreferrer">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true" focusable="false" style="margin-right:8px;">
+              <path d="M12 0C5.372 0 0 5.373 0 12c0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.726-4.042-1.61-4.042-1.61-.546-1.388-1.333-1.758-1.333-1.758-1.089-.745.083-.73.083-.73 1.205.084 1.84 1.236 1.84 1.236 1.07 1.834 2.807 1.304 3.492.997.108-.776.418-1.305.76-1.605-2.665-.304-5.467-1.334-5.467-5.933 0-1.311.468-2.38 1.235-3.22-.123-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.3 1.23a11.5 11.5 0 013.003-.404c1.018.005 2.045.138 3.003.404 2.29-1.552 3.296-1.23 3.296-1.23.654 1.653.242 2.874.12 3.176.77.84 1.234 1.909 1.234 3.22 0 4.61-2.807 5.625-5.48 5.922.43.37.81 1.103.81 2.222 0 1.606-.015 2.9-.015 3.293 0 .322.217.694.825.576C20.565 21.796 24 17.3 24 12c0-6.627-5.373-12-12-12z"/>
+            </svg>
+            View on GitHub
+          </a>
+        </div>
+      </div>
+
+      <!-- Project 4 -->
+      <div class="project-card">
+        <h3 class="project-title">Ben Emran WordPress Store</h3>
+        <p class="project-description">
+          Designed and implemented a responsive WordPress e-commerce site, customized themes, and integrated plugins for SEO, performance, and UX.
+        </p>
+        <ul class="project-tech">
+          <li>WordPress</li>
+          <li>WooCommerce</li>
+        </ul>
+        <div class="project-links center-btn">
+          <a href="https://github.com/Khadija-Emran/BenEmran.git" class="btn btn-github" target="_blank" rel="noopener noreferrer">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true" focusable="false" style="margin-right:8px;">
+              <path d="M12 0C5.372 0 0 5.373 0 12c0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.726-4.042-1.61-4.042-1.61-.546-1.388-1.333-1.758-1.333-1.758-1.089-.745.083-.73.083-.73 1.205.084 1.84 1.236 1.84 1.236 1.07 1.834 2.807 1.304 3.492.997.108-.776.418-1.305.76-1.605-2.665-.304-5.467-1.334-5.467-5.933 0-1.311.468-2.38 1.235-3.22-.123-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.3 1.23a11.5 11.5 0 013.003-.404c1.018.005 2.045.138 3.003.404 2.29-1.552 3.296-1.23 3.296-1.23.654 1.653.242 2.874.12 3.176.77.84 1.234 1.909 1.234 3.22 0 4.61-2.807 5.625-5.48 5.922.43.37.81 1.103.81 2.222 0 1.606-.015 2.9-.015 3.293 0 .322.217.694.825.576C20.565 21.796 24 17.3 24 12c0-6.627-5.373-12-12-12z"/>
+            </svg>
+            View on GitHub
+          </a>
+        </div>
+      </div>
+
+      <!-- Project 5 -->
+      <div class="project-card">
+        <h3 class="project-title">Smart Online Store (Graduation Project)</h3>
+        <p class="project-description">
+          Built a full-stack e-commerce system with admin and user dashboards, developed role-based access, and dynamic product management.
+        </p>
+        <ul class="project-tech">
+          <li>Full-Stack</li>
+          <li>PHP</li>
+          <li>MySQL</li>
+        </ul>
+        <div class="project-links center-btn">
+          <a href="https://github.com/Khadija-Emran/SmartShop.git" class="btn btn-github" target="_blank" rel="noopener noreferrer">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true" focusable="false" style="margin-right:8px;">
+              <path d="M12 0C5.372 0 0 5.373 0 12c0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.726-4.042-1.61-4.042-1.61-.546-1.388-1.333-1.758-1.333-1.758-1.089-.745.083-.73.083-.73 1.205.084 1.84 1.236 1.84 1.236 1.07 1.834 2.807 1.304 3.492.997.108-.776.418-1.305.76-1.605-2.665-.304-5.467-1.334-5.467-5.933 0-1.311.468-2.38 1.235-3.22-.123-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.3 1.23a11.5 11.5 0 013.003-.404c1.018.005 2.045.138 3.003.404 2.29-1.552 3.296-1.23 3.296-1.23.654 1.653.242 2.874.12 3.176.77.84 1.234 1.909 1.234 3.22 0 4.61-2.807 5.625-5.48 5.922.43.37.81 1.103.81 2.222 0 1.606-.015 2.9-.015 3.293 0 .322.217.694.825.576C20.565 21.796 24 17.3 24 12c0-6.627-5.373-12-12-12z"/>
+            </svg>
+            View on GitHub
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+<section id="language" class="section language" tabindex="-1">
+      <div class="container">
+            <h2 class="languages-title" data-i18n="skills.languagesTitle">Languages</h2>
+<div class="languages-container" role="list" aria-label="Language proficiency levels">
+  <div class="language-item" role="listitem">
+    <span class="language-label">Arabic</span>
+    <div class="progress-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="100" aria-label="Arabic proficiency 100%">
+      <div class="progress-fill" style="--progress: 100%;">100%</div>
+    </div>
+  </div>
+
+  <div class="language-item" role="listitem">
+    <span class="language-label">English</span>
+    <div class="progress-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="85" aria-label="English proficiency 85%">
+      <div class="progress-fill" style="--progress: 85%;">85%</div>
+    </div>
+  </div>
+
+  <div class="language-item" role="listitem">
+    <span class="language-label">German</span>
+    <div class="progress-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="75" aria-label="German proficiency 75%">
+      <div class="progress-fill" style="--progress: 75%;">75%</div>
+    </div>
+  </div>
+</div>
+
+      </div>
+</section>
+    <section id="contact" class="section contact" tabindex="-1">
+      <div class="container">
+        <h2 data-i18n="contact.title">Contact Me</h2>
+         <form 
+  id="contact-form" 
+  action="https://formspree.io/f/myzpldap" 
+  method="POST" 
+  novalidate 
+  aria-label="Contact form"
+>
+  <label for="name" data-i18n="contact.nameLabel">Name</label>
+  <input
+    type="text"
+    id="name"
+    name="name"
+    required
+    placeholder="Your full name"
+    aria-required="true"
+    aria-describedby="name-error"
+  />
+  <span id="name-error" class="error-message" aria-live="polite"></span>
+
+  <label for="email" data-i18n="contact.emailLabel">Email</label>
+  <input
+    type="email"
+    id="email"
+    name="email"
+    required
+    placeholder="you@example.com"
+    aria-required="true"
+    aria-describedby="email-error"
+  />
+  <span id="email-error" class="error-message" aria-live="polite"></span>
+
+  <label for="message" data-i18n="contact.messageLabel">Message</label>
+  <textarea
+    id="message"
+    name="message"
+    required
+    rows="5"
+    placeholder="Write your message here..."
+    aria-required="true"
+    aria-describedby="message-error"
+  ></textarea>
+  <span id="message-error" class="error-message" aria-live="polite"></span>
+
+  <div class="center-btn">
+    <button type="submit" class="btn btn-primary" data-i18n="contact.sendBtn">
+      Send Message
+    </button>
+    <p id="form-success" class="success-message" role="alert" aria-live="polite"></p>
+  </div>
+</form>
+      </div>
+    </section>
+  </main>
+
+  <footer role="contentinfo">
+    <div class="container footer-wrapper">
+      <p>© 2025 Khadija Emran</p>
+      <nav aria-label="Social media links" class="social-icons">
+        <a href="https://github.com/Khadija-Emran" target="_blank" rel="noopener" aria-label="GitHub">
+          <i class="fab fa-github"></i>
+        </a>
+        <a href="https://linkedin.com/in/khadijaemran" target="_blank" rel="noopener" aria-label="LinkedIn">
+          <i class="fab fa-linkedin"></i>
+        </a>
+        <a href="https://twitter.com/khadijaemran" target="_blank" rel="noopener" aria-label="Twitter">
+          <i class="fab fa-twitter"></i>
+        </a>
+      </nav>
+    </div>
+  </footer>
+   
+    <script src="script.js" defer></script>
+     <script src="https://cdnjs.cloudflare.com/ajax/libs/lottie-web/5.9.6/lottie.min.js"></script>
+</body>
+</html>
